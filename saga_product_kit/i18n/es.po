@@ -1,0 +1,210 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#   * saga_product_kit
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 00:00+0000\n"
+"PO-Revision-Date: 2026-11-28 00:00+0000\n"
+"Last-Translator: SAGA LATAM\n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,help:saga_product_kit.field_product_product__saga_is_kit
+#: model:ir.model.fields,help:saga_product_kit.field_product_template__saga_is_kit
+msgid "A kit is sold as a single product and delivered as its components. Its availability is computed from the stock of its components."
+msgstr "Un combo se vende como un solo producto y se entrega como sus componentes. Su disponibilidad se calcula con el stock de sus componentes."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_kit_line.py:0
+msgid "A kit cannot contain itself."
+msgstr "Un combo no puede contenerse a sí mismo."
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_saga_product_kit_line__component_id
+#: model_terms:ir.ui.view,arch_db:saga_product_kit.saga_kit_summary_table
+msgid "Component"
+msgstr "Componente"
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_kit_line.py:0
+#, python-format
+msgid "Component %s is a kit. Nested kits are not supported."
+msgstr "El componente %s es un combo. No se permiten combos dentro de otros combos."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_kit_line.py:0
+#, python-format
+msgid "Component %s must be a goods product."
+msgstr "El componente %s debe ser un producto de tipo Bienes."
+
+#. module: saga_product_kit
+#: model_terms:ir.ui.view,arch_db:saga_product_kit.report_saleorder_document_saga_kit
+msgid "Includes:"
+msgstr "Incluye:"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_product_product__saga_is_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_product_template__saga_is_kit
+msgid "Is a Kit"
+msgstr "Es combo"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_saga_product_kit_line__kit_tmpl_id
+#: model:ir.model.fields,field_description:saga_product_kit.field_stock_move__saga_kit_tmpl_id
+#: model_terms:ir.ui.view,arch_db:saga_product_kit.product_template_form_view_saga_kit
+#: model_terms:ir.ui.view,arch_db:saga_product_kit.saga_kit_summary_table
+msgid "Kit"
+msgstr "Combo"
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_template.py:0
+#, python-format
+msgid "Kit %s cannot be purchased. Purchase its components instead."
+msgstr "El combo %s no se puede comprar. Compre sus componentes."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_template.py:0
+#, python-format
+msgid "Kit %s cannot have variants."
+msgstr "El combo %s no puede tener variantes."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_template.py:0
+#, python-format
+msgid "Kit %s cannot track inventory: its availability is computed from its components."
+msgstr "El combo %s no puede llevar inventario propio: su disponibilidad se calcula con sus componentes."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_kit_line.py:0
+#, python-format
+msgid "Kit %s has the same component on more than one line."
+msgstr "El combo %s tiene el mismo componente en más de una línea."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_template.py:0
+#, python-format
+msgid "Kit %s must be a goods product."
+msgstr "El combo %s debe ser un producto de tipo Bienes."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_template.py:0
+#, python-format
+msgid "Kit %s must have at least one component."
+msgstr "El combo %s debe tener al menos un componente."
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_stock_move__saga_kit_line_id
+msgid "Kit Component"
+msgstr "Componente de combo"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_product_product__saga_kit_line_ids
+#: model:ir.model.fields,field_description:saga_product_kit.field_product_template__saga_kit_line_ids
+msgid "Kit Components"
+msgstr "Componentes del combo"
+
+#. module: saga_product_kit
+#: model_terms:ir.ui.view,arch_db:saga_product_kit.product_template_search_view_saga_kit
+msgid "Kits"
+msgstr "Combos"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_product_product__saga_kit_free_qty
+#: model:ir.model.fields,field_description:saga_product_kit.field_product_template__saga_kit_free_qty
+msgid "Kits Available"
+msgstr "Combos disponibles"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_product_product__saga_kit_qty_available
+#: model:ir.model.fields,field_description:saga_product_kit.field_product_template__saga_kit_qty_available
+msgid "Kits On Hand"
+msgstr "Combos a la mano"
+
+#. module: saga_product_kit
+#: model_terms:ir.ui.view,arch_db:saga_product_kit.saga_kit_summary_table
+msgid "Kits included"
+msgstr "Combos incluidos"
+
+#. module: saga_product_kit
+#: model:ir.model,name:saga_product_kit.model_saga_product_kit_line
+msgid "Product Kit Component"
+msgstr "Componente de combo"
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_template.py:0
+#, python-format
+msgid "Product %s already has a Manufacturing kit bill of materials."
+msgstr "El producto %s ya tiene una lista de materiales tipo kit de Fabricación."
+
+#. module: saga_product_kit
+#: model_terms:ir.ui.view,arch_db:saga_product_kit.saga_kit_summary_table
+msgid "Quantity"
+msgstr "Cantidad"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_saga_product_kit_line__quantity
+msgid "Quantity per Kit"
+msgstr "Cantidad por combo"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,help:saga_product_kit.field_saga_product_kit_line__quantity
+msgid "Quantity of this component, in the component's unit of measure, needed for one unit of the kit."
+msgstr "Cantidad de este componente, en su unidad de medida, necesaria para una unidad del combo."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_kit_line.py:0
+#, python-format
+msgid "The quantity of component %s must be greater than zero."
+msgstr "La cantidad del componente %s debe ser mayor que cero."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_kit_line.py:0
+msgid "This kit component was already used in stock moves and cannot be deleted. Create a new kit instead."
+msgstr "Este componente ya se usó en movimientos de inventario y no se puede eliminar. Cree un combo nuevo."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_kit_line.py:0
+msgid "This kit component was already used in stock moves and cannot be modified. Create a new kit instead."
+msgstr "Este componente ya se usó en movimientos de inventario y no se puede modificar. Cree un combo nuevo."
+
+#. module: saga_product_kit
+#. odoo-python
+#: code:addons/saga_product_kit/models/product_template.py:0
+msgid "This kit was already used in stock moves and cannot stop being a kit. Archive it and create a new product instead."
+msgstr "Este combo ya se usó en movimientos de inventario y no puede dejar de ser combo. Archívelo y cree un producto nuevo."
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_saga_product_kit_line__component_uom_id
+msgid "Unit"
+msgstr "Unidad"
+
+#. module: saga_product_kit
+#: model:ir.model.fields,field_description:saga_product_kit.field_saga_product_kit_line__component_cost
+msgid "Unit Cost"
+msgstr "Costo unitario"
+
+#. module: saga_product_kit
+#: model_terms:ir.ui.view,arch_db:saga_product_kit.product_template_form_view_saga_kit
+msgid "Update Cost from Components"
+msgstr "Actualizar costo desde componentes"

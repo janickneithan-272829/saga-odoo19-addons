@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_saga_product_kit_line_user,saga.product.kit.line user,model_saga_product_kit_line,base.group_user,1,0,0,0
+access_saga_product_kit_line_sale_manager,saga.product.kit.line sale manager,model_saga_product_kit_line,sales_team.group_sale_manager,1,1,1,1
+access_saga_product_kit_line_stock_manager,saga.product.kit.line stock manager,model_saga_product_kit_line,stock.group_stock_manager,1,1,1,1

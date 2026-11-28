@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_form_view_saga_kit" model="ir.ui.view">
+        <field name="name">product.template.form.saga.kit</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Kit" name="saga_kit" invisible="type != 'consu'">
+                    <group>
+                        <group>
+                            <field name="saga_is_kit"/>
+                        </group>
+                        <group invisible="not saga_is_kit">
+                            <field name="saga_kit_qty_available"/>
+                            <field name="saga_kit_free_qty"/>
+                        </group>
+                    </group>
+                    <field name="saga_kit_line_ids" invisible="not saga_is_kit">
+                        <list editable="bottom">
+                            <field name="sequence" widget="handle"/>
+                            <field name="component_id"/>
+                            <field name="quantity"/>
+                            <field name="component_uom_id"/>
+                            <field name="component_cost" optional="show"/>
+                            <field name="company_id" column_invisible="True"/>
+                        </list>
+                    </field>
+                    <button name="action_saga_update_kit_cost"
+                            type="object"
+                            string="Update Cost from Components"
+                            class="btn-secondary"
+                            invisible="not saga_is_kit"/>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_template_search_view_saga_kit" model="ir.ui.view">
+        <field name="name">product.template.search.saga.kit</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_search_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator/>
+                <filter name="saga_kits" string="Kits" domain="[('saga_is_kit', '=', True)]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

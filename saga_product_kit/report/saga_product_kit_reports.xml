@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="saga_kit_summary_table">
+        <t t-set="saga_kits" t-value="o._saga_kit_summary()"/>
+        <div t-if="saga_kits" class="mt-4" name="saga_kit_summary">
+            <h5>Kits included</h5>
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Kit</th>
+                        <th>Component</th>
+                        <th class="text-end">Quantity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <t t-foreach="saga_kits" t-as="kit">
+                        <tr t-foreach="kit['components']" t-as="component">
+                            <td>
+                                <t t-if="component_first">
+                                    <span t-out="kit['kit'].display_name"/>
+                                    (<span t-out="kit['kit_qty']" t-options="{'widget': 'float', 'precision': 2}"/>)
+                                </t>
+                            </td>
+                            <td><span t-out="component['product'].display_name"/></td>
+                            <td class="text-end">
+                                <span t-out="component['qty']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                <span t-out="component['uom'].name"/>
+                            </td>
+                        </tr>
+                    </t>
+                </tbody>
+            </table>
+        </div>
+    </template>
+
+    <template id="report_delivery_document_saga_kit" inherit_id="stock.report_delivery_document">
+        <xpath expr="//div[hasclass('page')]" position="inside">
+            <t t-call="saga_product_kit.saga_kit_summary_table"/>
+        </xpath>
+    </template>
+
+    <template id="report_picking_saga_kit" inherit_id="stock.report_picking">
+        <xpath expr="//div[hasclass('page')]" position="inside">
+            <t t-call="saga_product_kit.saga_kit_summary_table"/>
+        </xpath>
+    </template>
+
+    <template id="report_saleorder_document_saga_kit" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//td[@name='td_product_name']" position="inside">
+            <div t-if="line.product_id.saga_is_kit" class="small text-muted" name="saga_kit_components">
+                <span>Includes:</span>
+                <ul class="mb-0">
+                    <li t-foreach="line.product_id.product_tmpl_id.saga_kit_line_ids" t-as="kit_line">
+                        <span t-out="kit_line.quantity" t-options="{'widget': 'float', 'precision': 2}"/>
+                        <span t-out="kit_line.component_uom_id.name"/> -
+                        <span t-out="kit_line.component_id.display_name"/>
+                    </li>
+                </ul>
+            </div>
+        </xpath>
+    </template>
+</odoo>
