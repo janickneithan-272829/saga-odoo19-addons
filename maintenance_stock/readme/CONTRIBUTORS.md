@@ -1,0 +1,2 @@
+- David Alonso \<david.alonso@solvos.es\>
+- SAGA LATAM GROUP SOLUTIONS SA (migration to 19.0)
